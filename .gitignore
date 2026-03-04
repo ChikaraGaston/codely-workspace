@@ -1,0 +1,50 @@
+# System & Temporary files
+*~
+.*.swp
+.nfs*
+*.bak
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Node.js (if any)
+node_modules/
+package-lock.json
+yarn.lock
+*.pid
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+*.key
+*.pem
+
+# Build artifacts
+dist/
+build/
+*.o
+*.a
+
+# Local configs (optional - uncomment if needed)
+# *.local
